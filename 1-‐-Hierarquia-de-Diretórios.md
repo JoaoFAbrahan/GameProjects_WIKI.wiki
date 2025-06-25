@@ -10,149 +10,213 @@ A organização da estrutura de arquivos e pastas desempenha um papel crucial na
 ProjectRoot
 ├── Content
 │   ├── Assets
-│   │   ├── Animations
-│   │   │   ├── Player
-│   │   │   │   ├── BaseMovimentation
-│   │   │   │   │   ├── [] AN_PlayerIdle
-│   │   │   │   │   └── [] ...
-│   │   │   │   ├── Combat
-│   │   │   │   ├── Climbing
-│   │   │   │   ├── Dialogues
-│   │   │   │   ├── Interactions
-│   │   │   │   └── ...
-│   │   │   ├── NPC_Merchant
-│   │   │   └── ...
-│   │   ├── Models
+│   │   ├── BlueprintProps
 │   │   │   ├── Architectures
-│   │   │   │   ├── CastleWall01
-│   │   │   │   │   ├── [] MI_CastleWall01_Mat01
-│   │   │   │   │   ├── [] SM_CastleWall01
-│   │   │   │   │   ├── [] T_CastleWall01_AL
-│   │   │   │   │   ├── [] T_CastleWall01_NM
+│   │   │   │   ├── AncientRuins
+│   │   │   │   ├── Cities
+│   │   │   │   │   ├── FactionName
 │   │   │   │   │   └── ...
-│   │   │   │   ├── Pillar01
-│   │   │   │   └── ...
+│   │   │   │   ├── Dungeon
+│   │   │   │   │   ├── DungeonName
+│   │   │   │   │   └── ...
+│   │   │   │   ├── Furnitures
+│   │   │   │   └── Others
 │   │   │   ├── Characters
-│   │   │   │   ├── Enemy01
-│   │   │   │   │   ├── [] MI_Enemy01_Mat01
-│   │   │   │   │   ├── [] SM_Enemy0101
-│   │   │   │   │   ├── [] T_Enemy01_AL
-│   │   │   │   │   ├── [] T_Enemy01_NM
+│   │   │   │   ├── Bosses
+│   │   │   │   ├── Fauna
+│   │   │   │   │   ├── Arid
+│   │   │   │   │   ├── Cold
+│   │   │   │   │   ├── Forests
+│   │   │   │   │   ├── Grasslands
+│   │   │   │   │   ├── Underwater
+│   │   │   │   │   └── Wetlands
+│   │   │   │   ├── NPCs
+│   │   │   │   │   ├── RaceName
 │   │   │   │   │   └── ...
-│   │   │   │   ├── Player
-│   │   │   │   └── ...
-│   │   │   ├── Environments
-│   │   │   ├── Furnitures          
-│   │   │   └── Nature
-│   │   ├── PrototypeObjects
-│   │   │   ├── LevelBlockout
-│   │   │   │   ├── Materials
-│   │   │   │   │   ├── [] MI_Prototype01
+│   │   │   │   ├── Enemies
+│   │   │   │   │   ├── Humanoids
+│   │   │   │   │   ├── Monsters
 │   │   │   │   │   └── ...
-│   │   │   │   └── Meshes            
-│   │   │   └── LightCorrection
-│   │   │       ├── [] SM_LightCorrector
-│   │   │       ├── [] MI_LightCorrector_Mat01
-│   │   │       └── ...
-│   │   └── Surfaces
-│   │       ├── Forest01
-│   │       │   ├── [] T_Forest01_AL
-│   │       │   ├── [] T_Forest01_CP
-│   │       │   └── ...
-│   │       ├── Grass01
-│   │       └── ...     
+│   │   │   │   └── Playable
+│   │   │   │       ├── CharacterName
+│   │   │   │       └── ...
+│   │   │   ├── Nature
+│   │   │   │   ├── Arid
+│   │   │   │   │   ├── Ashes
+│   │   │   │   │   │   └── Surfaces
+│   │   │   │   │   ├── Desert
+│   │   │   │   │   │   └── ...
+│   │   │   │   │   ├── Toxic
+│   │   │   │   │   │   └── ...
+│   │   │   │   │   └── Vulcanic
+│   │   │   │   │       └── ...
+│   │   │   │   ├── Cold
+│   │   │   │   │   ├── Taiga
+│   │   │   │   │   │   └── ...
+│   │   │   │   │   └── Tundra
+│   │   │   │   │       └── ...
+│   │   │   │   ├── Forests
+│   │   │   │   │   ├── Ancient
+│   │   │   │   │   │   └── ...
+│   │   │   │   │   ├── Tropical
+│   │   │   │   │   │   └── ...
+│   │   │   │   │   └── Temperate 
+│   │   │   │   │       └── ...        
+│   │   │   │   ├── Grasslands
+│   │   │   │   │   ├── Savanna
+│   │   │   │   │   │   └── ...
+│   │   │   │   │   └── Plains
+│   │   │   │   │       └── ...
+│   │   │   │   ├── Underwater
+│   │   │   │   │   ├── Ocean
+│   │   │   │   │   │   └── ...
+│   │   │   │   │   └── River
+│   │   │   │   │       └── ...
+│   │   │   │   └── Wetlands
+│   │   │   │       ├── Swamp
+│   │   │   │       │   └── ...
+│   │   │   │       └── Coast
+│   │   │   │           └── ...
+│   │   │   └── Vehicles
+│   │   │       ├── Airships
+│   │   │       ├── Mounts
+│   │   │       ├── Ships
+│   │   │       └── Wagons
+│   │   └── Models
+│   │       ├── Architectures
+│   │       │   ├── AncientRuins
+│   │       │   │   ├── ModelName
+│   │       │   │   │   ├── Animatioms
+│   │       │   │   │   ├── Materials
+│   │       │   │   │   ├── Meshes
+│   │       │   │   │   ├── Particles
+│   │       │   │   │   ├── SoundEffects
+│   │       │   │   │   └── Textures
+│   │       │   │   └── ... 
+│   │       │   ├── Cities
+│   │       │   │   └── ... 
+│   │       │   ├── Dungeon
+│   │       │   │   └── ...  
+│   │       │   ├── Furnitures
+│   │       │   │   └── ... 
+│   │       │   └── Others
+│   │       │       └── ... 
+│   │       ├── Characters
+│   │       │   ├── Bosses
+│   │       │   │   ├── CharacterName
+│   │       │   │   │   ├── Animatioms
+│   │       │   │   │   ├── Materials
+│   │       │   │   │   ├── Meshes
+│   │       │   │   │   ├── Particles
+│   │       │   │   │   ├── SoundEffects
+│   │       │   │   │   └── Textures
+│   │       │   │   └── ...
+│   │       │   ├── Enemies
+│   │       │   │   └── ...
+│   │       │   ├── Fauna
+│   │       │   │   └── ...
+│   │       │   ├── NPCs
+│   │       │   │   └── ...
+│   │       │   └── Playable
+│   │       │       └── ...
+│   │       ├── Nature
+│   │       │   ├── Arid
+│   │       │   │   ├── ModelName
+│   │       │   │   │   ├── Animatioms
+│   │       │   │   │   ├── Materials
+│   │       │   │   │   ├── Meshes
+│   │       │   │   │   ├── Particles
+│   │       │   │   │   ├── SoundEffects
+│   │       │   │   │   └── Textures
+│   │       │   │   └── ... 
+│   │       │   ├── Cold
+│   │       │   │   └── ... 
+│   │       │   ├── Forests
+│   │       │   │   └── ...        
+│   │       │   ├── Grasslands
+│   │       │   │   └── ... 
+│   │       │   ├── Underwater
+│   │       │   │   └── ... 
+│   │       │   └── Wetlands
+│   │       │       └── ... 
+│   │       ├── PrototypeObjects
+│   │       │   ├── FurnitureBlockout
+│   │       │   └── SceneBlockout
+│   │       ├── Shared
+│   │       │   ├── Animatioms
+│   │       │   ├── Materials
+│   │       │   ├── Particles
+│   │       │   ├── SoundEffects
+│   │       │   └── Textures
+│   │       └── Vehicles
+│   │           ├── ModelName
+│   │           │   ├── Animatioms
+│   │           │   ├── Materials
+│   │           │   ├── Meshes
+│   │           │   ├── Particles
+│   │           │   ├── SoundEffects
+│   │           │   └── Textures
+│   │           └── ...       
 │   ├── Blueprints
-│   │   ├── Components
-│   │   │   ├── [] BP_InventorySystem
-│   │   │   ├── [] BP_ClimbSystem
-│   │   │   └── ...
-│   │   ├── Enemies
-│   │   │   ├── Enemy01
-│   │   │   │   ├── [] BP_IAEnemy01
-│   │   │   │   └── ...
-│   │   │   └── ...
-│   │   ├── NPCs
-│   │   └── Player
+│   │   ├── FeatureName
+│   │   │   ├── Components
+│   │   │   ├── Enumerators
+│   │   │   └── Structs
+│   │   ├── ...
+│   │   └── Shared
+│   │       ├── Components
+│   │       ├── Enumerators
+│   │       └── Structs
 │   ├── Developers
-│   │   ├── YourUserName
-│   │   │   ├── [] BP_TestObject01
-│   │   │   └── ...
-│   │   └── ...
+│   │   └── User
 │   ├── GameModes
 │   │   ├── Gameplay
-│   │   │   ├── [] GM_PlayerGameMode_DEFAULT
-│   │   │   └── ...
-│   │   └── UI
-│   ├── UI
-│   │   ├── Widgets
-│   │   │   ├── [] UI_MainMenu
-│   │   │   ├── [] UI_OptionsMenu
-│   │   │   └── ...
-│   │   ├── Elements          
-│   │   └── Fonts
-│   ├── ProjectSettings
-│   │   ├── [] T_SplashProject
-│   │   └── ...
-│   ├── Sounds
-│   │   ├── OST
-│   │   │   ├── [] SW_MainMenu_Theme
-│   │   │   └── ...
-│   │   └── SFX
+│   │   └── UserInterface
 │   ├── Scenes
-│   │   ├── MapLevels
-│   │   │   ├── Level01
-│   │   │   │   ├── Layers
-│   │   │   │   │   ├── [] LL_GrassLayer_LayerInfo
-│   │   │   │   │   └── ...
-│   │   │   │   ├── [] MAP_Level01
-│   │   │   │   └── ...
-│   │   │   └── ...
-│   │   └── UILevels
-│   │       ├── [] UMAP_MainMenu
-│   │       └── ...
-│   ├── VFX
-│   │   ├── Particles
-│   │   │   ├── Explosion01
-│   │   │   │   ├── [] NE_Explosion01
-│   │   │   │   ├── [] T_Explosion01_Particle01
-│   │   │   │   └── ...
-│   │   │   └── ...
-│   │   ├── Shaders
-│   │   │   ├── Materials
-│   │   │   │   ├── [] M_MaterialMaster01
-│   │   │   │   └── ...
-│   │   │   ├── MaterialFunctions
-│   │   │   │   ├── AssetMaterial
-│   │   │   │   │   ├── [] MF_BlendNoise
-│   │   │   │   │   └── ...
-│   │   │   │   ├── COMMON
-│   │   │   │   │   ├── [] MF_UVTileFunction
-│   │   │   │   │   └── ...
-│   │   │   │   ├── RiverMaterial
-│   │   │   │   └── ...
-│   │   │   └── SourceTextures
-│   │   │       ├── [] T_MipMapChecker
-│   │   │       ├── [] T_Checker2k
+│   │   ├── DEBUG_Level
+│   │   ├── MAP_Level
+│   │   └── UI_Level
+│   ├── SoundTracks
+│   ├── UserInteface
+│   │   ├── Fonts
+│   │   ├── HUD
+│   │   │   ├── WidgetName
+│   │   │   │   ├── Components
+│   │   │   │   ├── Enumerators
+│   │   │   │   ├── Resources
+│   │   │   │   │   ├── Icons
+│   │   │   │   │   ├── Images
+│   │   │   │   │   ├── Particles
+│   │   │   │   │   └── SoundEffects
+│   │   │   │   └── Structs
+│   │   │   ├── ...
+│   │   │   └── Shared
 │   │   │       └── ...
-│   │   └── LUTs
-│   │       ├── BLACK_LUTs
-│   │       │   ├── [] LUT_Black01
-│   │       │   └── ...
+│   │   └── UI
 │   │       └── ...
-│   └── C++ Classes
-│       ├── ProjectName
-│       │   ├── [] GMCD_CppGameMode_DEFAULT
-│       │   └── ...
-│       ├── Climb_MODULE
-│       │   ├── Private
-│       │   │   ├── [] CD_PlayerCharacter
-│       │   │   ├── [] ICD_PlayerCombat
-│       │   │   └── ...
-│       │   └── Public
-│       ├── Combat_MODULE
-│       └── ...
-├── [] .gitignore
-├── [] .gitattributes
+│   └── VisualEffects
+│       ├── LUTs
+│       ├── Particles
+│       │   ├── NiagaraEffectName
+│       │   │   └── Components
+│       │   │       ├── Materials
+│       │   │       └── Textures
+│       │   ├── ...
+│       │   └── Shared
+│       └── Shaders
+│           ├── Materials
+│           │   ├── MaterialCategoryName
+│           │   │   ├── MaterialFunction
+│           │   │   └── Textures
+│           │   └── ...
+│           ├── PostProcess
+│           │   └── ...
+│           └── Shared
+│               ├── MaterialFunction
+│               └── Textures
+├── C++ Classes
+├── [].gitignore
+├── [].gitattributes
 ├── [] LICENSE
 └── [] README
 ```
